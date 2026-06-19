@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Explainer"
+  short_description: "Explain with diagrams and images"
+  default_prompt: "Use $visual-explainer to explain this with the clearest mix of Mermaid diagrams, real screenshots, and generated images."
